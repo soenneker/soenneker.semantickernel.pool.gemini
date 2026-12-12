@@ -47,7 +47,7 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.SemanticKernel.Connectors.Google" Version="1.81.0-alpha" />
-        <PackageReference Include="Soenneker.SemanticKernel.Pool" Version="11.0.519" />
-        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2200" />
+        <PackageReference Include="Soenneker.SemanticKernel.Pool" Version="11.0.520" />
+        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2201" />
     </ItemGroup>
 </Project>
